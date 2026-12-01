@@ -52,14 +52,14 @@ PythonIntermedio - Trabajo Final/
 │   │   └── sidebar.py
 │   │
 │   ├── services/
-│ 	│ 	├── customer_service.py
-│ 	│ 	├── product_service.py
-│ 	│ 	└── sale_service.py 
+│   │   ├── customer_service.py
+│   │   ├── product_service.py
+│   │   └── sale_service.py 
 │   │
 │   ├── views/
-│ 	│ 	├── customer_view.py
-│ 	│ 	├── product_view.py
-│ 	│ 	└── sale_view.py 
+│   │   ├── customer_view.py
+│   │   ├── product_view.py
+│   │   └── sale_view.py 
 │   │
 │   ├── api_service.py
 │   ├── app.py
