@@ -116,13 +116,13 @@ Antes de ejecutar el proyecto, se necesita:
 Clonar el repositorio:
 
 ```
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/Franco-Orellana/TrabajoFinal-Tecno3FPythonIntermedio.git
 ```
 
 Ingresar a la carpeta:
 
 ```
-cd tp
+cd PythonIntermedio - Trabajo Final
 ```
 
 
