@@ -1,8 +1,7 @@
 import sqlite3
 from typing import Generator
 
-DB_NAME = "inventory.db"
-
+DB_NAME = "inventory.db" 
 
 def get_db_connection() -> Generator[sqlite3.Connection, None, None]:
     conn = sqlite3.connect(DB_NAME, check_same_thread=False)
@@ -33,7 +32,7 @@ def init_db() -> None:
                 CREATE TABLE IF NOT EXISTS customers (
                     id INTEGER PRIMARY KEY AUTOINCREMENT,
                     name TEXT NOT NULL,
-                    email TEXT,
+                    email TEXT NOT NULL UNIQUE,
                     phone TEXT
                 )
             """)
